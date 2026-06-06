@@ -1,5 +1,4 @@
-# Tarea Motor Inferencia
-Hacer un programa que permite ingresar el nombre y las notas de 10 aspirante y devuelva un listado con los nombres y la acción a tomar en base a sus notas. 
+# Variante Ejercicio Admisión
 
 **Integrantes:** 
 - Lizy Marian Bustillo Perez - 20182030426
