@@ -38,6 +38,7 @@
             this.lblConta = new System.Windows.Forms.Label();
             this.dgvresultado = new System.Windows.Forms.DataGridView();
             this.Btnregistro = new System.Windows.Forms.Button();
+            this.BtnCalculo = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvresultado)).BeginInit();
             this.SuspendLayout();
             // 
@@ -118,11 +119,11 @@
             // dgvresultado
             // 
             this.dgvresultado.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvresultado.Location = new System.Drawing.Point(498, 100);
+            this.dgvresultado.Location = new System.Drawing.Point(495, 100);
             this.dgvresultado.Name = "dgvresultado";
             this.dgvresultado.RowHeadersWidth = 51;
             this.dgvresultado.RowTemplate.Height = 24;
-            this.dgvresultado.Size = new System.Drawing.Size(576, 327);
+            this.dgvresultado.Size = new System.Drawing.Size(717, 327);
             this.dgvresultado.TabIndex = 9;
             this.dgvresultado.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvresultado_CellContentClick);
             // 
@@ -134,7 +135,7 @@
             this.Btnregistro.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.Btnregistro.Location = new System.Drawing.Point(149, 269);
             this.Btnregistro.Name = "Btnregistro";
-            this.Btnregistro.Padding = new System.Windows.Forms.Padding(5);
+            this.Btnregistro.Padding = new System.Windows.Forms.Padding(5, 5, 5, 5);
             this.Btnregistro.Size = new System.Drawing.Size(203, 49);
             this.Btnregistro.TabIndex = 0;
             this.Btnregistro.TabStop = false;
@@ -143,12 +144,29 @@
             this.Btnregistro.UseVisualStyleBackColor = true;
             this.Btnregistro.Click += new System.EventHandler(this.Btnregistro_Click_1);
             // 
+            // BtnCalculo
+            // 
+            this.BtnCalculo.BackColor = System.Drawing.SystemColors.ButtonFace;
+            this.BtnCalculo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnCalculo.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.BtnCalculo.Location = new System.Drawing.Point(212, 393);
+            this.BtnCalculo.Name = "BtnCalculo";
+            this.BtnCalculo.Padding = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.BtnCalculo.Size = new System.Drawing.Size(203, 49);
+            this.BtnCalculo.TabIndex = 10;
+            this.BtnCalculo.TabStop = false;
+            this.BtnCalculo.Text = "Realizar calculo";
+            this.BtnCalculo.UseVisualStyleBackColor = true;
+            this.BtnCalculo.Visible = false;
+            this.BtnCalculo.Click += new System.EventHandler(this.BtnCalculo_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.ClientSize = new System.Drawing.Size(1122, 476);
+            this.ClientSize = new System.Drawing.Size(1259, 476);
+            this.Controls.Add(this.BtnCalculo);
             this.Controls.Add(this.dgvresultado);
             this.Controls.Add(this.lblConta);
             this.Controls.Add(this.txtPsicologia);
@@ -179,6 +197,7 @@
         private System.Windows.Forms.TextBox txtPsicologia;
         private System.Windows.Forms.Label lblConta;
         private System.Windows.Forms.DataGridView dgvresultado;
+        private System.Windows.Forms.Button BtnCalculo;
     }
 }
 

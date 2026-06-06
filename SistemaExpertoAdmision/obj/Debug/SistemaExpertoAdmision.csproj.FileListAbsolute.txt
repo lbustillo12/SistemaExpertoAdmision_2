@@ -18,3 +18,24 @@ C:\Users\Lizy B\Downloads\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debu
 C:\Users\Lizy B\Downloads\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.CoreCompileInputs.cache
 C:\Users\Lizy B\Downloads\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.exe
 C:\Users\Lizy B\Downloads\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.pdb
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\bin\Debug\SistemaExpertoAdmision.exe.config
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\bin\Debug\SistemaExpertoAdmision.exe
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\bin\Debug\SistemaExpertoAdmision.pdb
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.AssemblyReference.cache
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.exe.config
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.Form1.resources
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.Properties.Resources.resources
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.GenerateResource.cache
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.CoreCompileInputs.cache
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.exe
+C:\Users\gmurillo\Source\Repos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.pdb
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\bin\Debug\SistemaExpertoAdmision.exe.config
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\bin\Debug\SistemaExpertoAdmision.exe
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\bin\Debug\SistemaExpertoAdmision.pdb
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.AssemblyReference.cache
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.Form1.resources
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.Properties.Resources.resources
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.GenerateResource.cache
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.csproj.CoreCompileInputs.cache
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.exe
+C:\Users\Lizy B\Videos\SistemaExpertoAdmision\SistemaExpertoAdmision\obj\Debug\SistemaExpertoAdmision.pdb
